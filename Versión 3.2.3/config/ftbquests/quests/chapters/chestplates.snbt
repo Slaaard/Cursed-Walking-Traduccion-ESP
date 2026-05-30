@@ -1,0 +1,1243 @@
+{
+	autofocus_id: "2592487CB9979903"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "chestplates"
+	group: "6F2ACED910A7F066"
+	icon: {
+		Count: 1
+		id: "marbledsarsenal:helmet_cm8m_gas_mask"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "13F2CEF60C41D370"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Protección básica forjada con viejo cuero. No es mucho, pero en este entorno &d&lcada trozo de armadura cuenta&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:leather_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5FC560102D95B1A6"
+			shape: "square"
+			size: 1.5d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "40FF36E714FD513D"
+					item: {
+						Count: 1
+						id: "minecraft:leather_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "63B8A7BB845C24E5"
+					item: {
+						Count: 1
+						id: "minecraft:leather_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5319A14FBF36C73B"
+					item: {
+						Count: 1
+						id: "minecraft:leather_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "135E6EE2226B6016"
+					item: {
+						Count: 1
+						id: "minecraft:leather_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Cuero"			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FC560102D95B1A6"]
+			description: ["Una línea de vida en un entorno donde el &4&laire mismo se vuelve hostil&r&r. La máscara de gas &e&lfiltra esporas tóxicas&r&r, &l&bvapores asfixiantes&r&r, y &9&lcualquier neblina antinatural que se desplace por la tierra baldía&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:cm7m_gas_mask"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "38C07BFCBF9BEC89"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "12CF548EEADB4616"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:helmet_cm6m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "36B45B6DA5250CE9"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:un_helmet_cm6m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "55BD949AD7CBC70A"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_helmet_cm6m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7FFDF44F116C9B3C"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:cm7m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "51E8B47C7667EEF8"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:cm7m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "07A2B3D46841E974"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:helmet_cm7m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "06CB7D5C5F3310E9"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:un_helmet_cm7m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10F4C51BE8B94E08"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_helmet_cm7m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0EEA92AF56BCCDE3"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:cm8m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "64B7ACAB3856513F"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:helmet_cm8m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "337E0004B74ADB99"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:un_helmet_cm8m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "14912621EC6E82CF"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_helmet_cm8m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "19ED747E567C06A0"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:white_gp5_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5A8154CC6300963D"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:black_gp5_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: true
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Máscaras de gas"			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5FC560102D95B1A6"]
+			description: ["Una enredada malla de arpillera y follaje, perfecta para &l&2desaparecer en el crecimiento excesivo&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:oak_ghillie_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0C3B639EA5C52243"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "3341C5D5FEBB91C6"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:oak_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "30A9E6E1D7CEE62D"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:spruce_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "53B7C5657110DF01"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:birch_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "497D0A0D06B1BB29"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:jungle_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42563101249C5AC0"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:acacia_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1444F284219D2537"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:dark_oak_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C2CAE79FB85D7D1"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:mangrove_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "13B4E9702A2B6695"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:cherry_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0387BD67F2692C4E"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:azalea_ghillie_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Traje de Camuflaje"			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5FC560102D95B1A6"]
+			description: ["Forjado con &6&lhierro sólido &r&r y construido para resistir los horrores que vagan por este entorno. No detendrá las amenazas verdaderamente malditas &r&r, pero es una mejora masiva &9&l desde chatarras recuperadas y cuero desgastado."]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:iron_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "32CF208A06AB75CF"
+			shape: "square"
+			size: 1.5d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "4F4CF878781327EA"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "37E1D40F309F804A"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "328EF5B1FE91FFC9"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "61E5589736554014"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de hierro"			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["32CF208A06AB75CF"]
+			description: ["Una barrera sellada entre tú y todo lo que el entorno ha llegado a ser. El traje de materiales peligrosos &4&lescuda contra el lodo corrosivo&r&r,&6&l las toxinas flotantes&r&r, y los horrores &d&linvisibles que persisten después de cada tormenta maldita&r&r. Te permite &a&lcaminar por ubicaciones donde ningún superviviente cuerdo se atrevería a respirar.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:hazmat_armor_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6EC98AAA21FBEA18"
+			shape: "square"
+			size: 1.25d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "346C17C3B6C07F0D"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:hazmat_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4F6A24FAD82DB4F4"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:hazmat_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6E5D96E5F6B41267"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:hazmat_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5379C180FB5853CC"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:hazmat_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Traje Hazmat"			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32CF208A06AB75CF"]
+			description: ["La armadura de diamante es un paso &6&lmasivo desde la insignificante armadura dorada&r&r. La armadura de diamante obliga a tus enemigos a temerte &3&l&r&r. Tú te transformas en una &e&lfortaleza andante&r&r mientras tus enemigos aún tiemblan por conseguir armadura de cuero."]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2592487CB9979903"
+			shape: "square"
+			size: 1.5d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "1B98E75318B21215"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7974B30745F3E9C1"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1DF59E5AFB788779"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "120482E446683E05"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Diamante"			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2592487CB9979903"]
+			description: ["Una losa de metal endurecido &r&r diseñada para recibir los golpes que tú no puedes permitirte. &7&lUsado para craftear portadores ligeros/pesados o armadura de juggernaut &r&r. Este plato &e&labsorbe balas, metralla y golpes salvajes &r&r que de otro modo acabarían con tu supervivencia &1&l.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "3AFC9DFB865A7EA9"
+			shape: "square"
+			tasks: [{
+				id: "27E60A4665C47FB2"
+				item: "marbledsarsenal:armor_plate"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3AFC9DFB865A7EA9"]
+			description: ["Un &8&lcompromiso entre la movilidad y la protección.&r&r El portaplatas ligero te permite &c&lmover rápido mientras mantienes los órganos vitales seguros&r.〖"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "3B2CE348E03C9CC8"
+			shape: "square"
+			size: 1.1d
+			tasks: [
+				{
+					id: "029C14EB34E51534"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_plate_carrier_light"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "64462F6BAE9B4C84"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:black_plate_carrier_light"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Portadores de Platos Ligeros"			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3B2CE348E03C9CC8"]
+			description: ["Los portadores pesados son un &a&lpaso por encima de los portadores ligeros&r&r, y los portadores pesados &c&lofrecen más armadura que los portadores ligeros&r&r, pero &9&lno ofrecen la misma movilidad&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "51801B9E6903B9B9"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5F1368A0C98AB1CB"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_plate_carrier_heavy"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68A2A4F297FB1DCF"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:black_plate_carrier_heavy"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Portadores de Platos Pesados"			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51801B9E6903B9B9"]
+			description: ["Una losa &0&lcaminante de metal y miseria&r&r. Construida con&9&ltitanio Encapada y placas reforzadas&r&r, la armadura Juggernaut convierte a tú en una &b&lfortaleza móvil&r&r que &a&ldesestima disparos&r&r, &d&lgarras&r&r, y &8&lmordiscos.&r&r Pero la movilidad es un lujo que tú renuncias en el momento en que te la pones.&1&lCada paso se siente como arrastrar una montaña a través de la ceniza&r.&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:black_juggernaut_armor_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4AC82DB85AB16252"
+			shape: "square"
+			size: 1.5d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "37D74C8302B97E78"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:black_juggernaut_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F297D8EAAAC9CFF"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:black_juggernaut_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "63C7572CB47D54A0"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:black_juggernaut_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7C9FDBD4DB96274C"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:black_juggernaut_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Juggernaut Negro"			x: 18.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["51801B9E6903B9B9"]
+			description: ["Una losa &0&lcaminante de metal y miseria&r&r. Construida con&9&ltitanio Encapada y placas reforzadas&r&r, la armadura Juggernaut convierte a tú en una &b&lfortaleza móvil&r&r que &a&ldesestima disparos&r&r, &d&lgarras&r&r, y &8&lmordiscos.&r&r Pero la movilidad es un lujo que tú renuncias en el momento en que te la pones.&1&lCada paso se siente como arrastrar una montaña a través de la ceniza&r.&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:olive_juggernaut_armor_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "268A738B34E97211"
+			shape: "square"
+			size: 1.5d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "4298ED76DE8C5A0C"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_juggernaut_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2CBCC118E97A99A0"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_juggernaut_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "73CE98797FE2B401"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_juggernaut_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4801A61DF2087F80"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:olive_juggernaut_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Juggernaut Olivo"			x: 18.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"268A738B34E97211"
+				"4AC82DB85AB16252"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Nacida de fuego antiguo y templada en las Profundidades donde &4&lningún Ligero sobrevive&r&r, la armadura de netherita es el &9&lpináculo de la protección&r&r. Desprecia &5&lel Calor&r&r, la decadencia&1&l&r&r, y los golpes&d&lque aplastarían metales inferiores&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "24551EBBDEBF9E33"
+			shape: "square"
+			size: 1.5d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "1DEBA7F421B4F0B6"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0A73E5E4461ED55A"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "148FD84C1F7D9D42"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "13799CF764DF7930"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de netherita"			x: 21.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2592487CB9979903"]
+			description: ["Forjado para el &1&lorden en un entorno que ha enloquecido&r&r. Estas piezas de armadura te permiten &e&lmantenerte firme contra el caos&r&r. Pesadas placas y acolchado reforzado &c&lpueden recibir golpes que harían añicos huesos&r&r, pero &b&lcada movimiento te recuerda lo frágil que se ha vuelto la humanidad. &r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:riot_armor_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4BAE1BD3B48217C9"
+			shape: "square"
+			size: 1.25d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "5D12A3E8CFE7E161"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:riot_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "71EAFF8526520B10"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:riot_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0949ADCC738295DD"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:riot_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F1217F50F1D4108"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:riot_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armaduras de Riot"			x: 8.125d
+			y: -1.875d
+		}
+		{
+			dependencies: ["2592487CB9979903"]
+			description: ["Esta armadura es una mezcla de &l&4fuerza implacable&r&r y&l&5artesanía avanzada&r&r. El acero proporciona &a&osólida defensa contra los peligros ordinarios&r&r, &e&lmientras que el titanio lo mantiene sorprendentemente ligero y resistente a la corrosión&r&r. Perfecto para &d&lsobrevivir a ambos criaturas infectadas y entornos hostiles.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "mcore:titanium_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2669E7ACDDFE04EC"
+			shape: "square"
+			size: 1.25d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "392DADCC1C0F7AF6"
+					item: {
+						Count: 1
+						id: "mcore:titanium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7849617494D46811"
+					item: {
+						Count: 1
+						id: "mcore:titanium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "765202270998199E"
+					item: {
+						Count: 1
+						id: "mcore:titanium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0B9ACB4A97BD4CB3"
+					item: {
+						Count: 1
+						id: "mcore:titanium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Titanio"			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2592487CB9979903"]
+			description: ["Diseñada para climas &l&6modernos,&r&r esta armadura táctica &e&lequilibra la protección&r&r, &l&ela movilidad&r&r y el &e&locultamiento.&r&r &4&lEl escudo de acero reforzado cubre áreas vitales&r&r mientras que los patrones de camuflaje especializados permiten a los soldados &c&lmoverse sin ser vistos en terrenos hostiles.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:winter_military_armor_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4FE71BA97D1BE0EF"
+			shape: "square"
+			size: 1.25d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "6B962ED3789D859E"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:winter_military_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7090019438E922CE"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:winter_military_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5007C3F22FC66842"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:winter_military_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55E44E442ED7E5B2"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:winter_military_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Camuflaje de Invierno"			x: 11.875d
+			y: -1.875d
+		}
+		{
+			dependencies: ["2592487CB9979903"]
+			description: ["Esta armadura es una mezcla de &l&4fuerza implacable&r&r y&l&5artesanía avanzada&r&r. El acero proporciona &a&osólida defensa contra los peligros ordinarios&r&r, &e&lmientras que el titanio lo mantiene sorprendentemente ligero y resistente a la corrosión&r&r. Perfecto para &d&lsobrevivir a ambos criaturas infectadas y entornos hostiles.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "mcore:steel_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "596D05C5A1ECE161"
+			shape: "square"
+			size: 1.25d
+			subtitle: "Desbloquea el conjunto completo para completar la misión"			tasks: [
+				{
+					id: "5D9997AF7BE8B13B"
+					item: {
+						Count: 1
+						id: "mcore:steel_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7BCC3848A45DEAFC"
+					item: {
+						Count: 1
+						id: "mcore:steel_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2960BB79DEE13655"
+					item: {
+						Count: 1
+						id: "mcore:steel_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "28310C1AF0B0CEC0"
+					item: {
+						Count: 1
+						id: "mcore:steel_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de acero"			x: 8.125d
+			y: 1.875d
+		}
+		{
+			dependencies: ["2592487CB9979903"]
+			description: ["Forjado para el &1&lorden en un entorno que ha enloquecido&r&r. Estas piezas de armadura te permiten &e&lmantenerte firme contra el caos&r&r. Pesadas placas y acolchado reforzado &c&lpueden recibir golpes que harían añicos huesos&r&r, pero &b&lcada movimiento te recuerda lo frágil que se ha vuelto la humanidad. &r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:swat_armor_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7A0116CCB988ACC3"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "171905FC9D2F9102"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:swat_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "46B45451D82F79A8"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:swat_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4A95B3FD9BC2AE11"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:swat_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5EF990266C22DA37"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:swat_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura de Despeje"			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2592487CB9979903"]
+			description: ["Diseñada para climas &l&6modernos,&r&r esta armadura táctica &e&lequilibra la protección&r&r, &l&ela movilidad&r&r y el &e&locultamiento.&r&r &4&lEl escudo de acero reforzado cubre áreas vitales&r&r mientras que los patrones de camuflaje especializados permiten a los soldados &c&lmoverse sin ser vistos en terrenos hostiles.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "marbledsarsenal:desert_military_armor_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7F7F3976012DC07B"
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "5DBF3E806C9B4BB8"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:desert_military_armor_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1AF1854CF72202B3"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:desert_military_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "380A7D222C8CEA22"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:desert_military_armor_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2B17C06ECDD22F34"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:desert_military_armor_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armadura Camuflaje Desierto"			x: 11.875d
+			y: 1.875d
+		}
+	]
+	title: "Equipo Protector"}

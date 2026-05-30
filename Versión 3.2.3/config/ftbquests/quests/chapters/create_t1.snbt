@@ -1,0 +1,562 @@
+{
+	autofocus_id: "3515E0CE2A2744DF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "create_t1"
+	group: "6DECDEC80935080E"
+	icon: "create:andesite_casing"
+	id: "106C52CA1F609478"
+	images: [
+		{
+			height: 1.5d
+			image: "cw:textures/quests/andesiteage.png"
+			order: 5
+			rotation: 0.0d
+			width: 10.0d
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			height: 3.0d
+			image: "create:textures/gui/logo.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 6.5d
+			y: -5.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"El viaje &6&lCrear&r&r comienza aquí. SU, en abreviatura, significa unidades de estrés."				""
+				"Utiliza la característica &6&lPonder&r&r de Crear para descubrir cómo usar cada Bloque."				""
+				"Cómo funciona:"				"Busca el objeto en &lJ e I&r o en tu inventario&r y pasa el cursor sobre él"				"- Pulsa la tecla asignada a \"ponderar\" (el predeterminado es W)"				"Activa el modo de inspección &l (predeterminado Q) para reflexionar acerca de más bloques"				"Si el ritmo es demasiado veloz, en la esquina inferior derecha encontrarás un botón para una lectura más pausada."				"¡Haz Clic! en los bloques que flotan a la izquierda para saber más acerca de bloques/características dependientes"			]
+			id: "66D897C8E769F0D4"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3311126DC36D436D"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "&l&fEl comienzo de crear"			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66D897C8E769F0D4"]
+			description: ["La única manera de &d&lconectar&r&r y &c&lproveer&r&r unidades de tensión a otros mecanismos."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "072E7E6E20BF3261"
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "5C469B39DDA2E20E"
+				item: "create:shaft"
+				type: "item"
+			}]
+			title: "&l&fEje"			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["072E7E6E20BF3261"]
+			description: ["La primera forma decente y económica de generar &5&lbigger&r&r cantidades de SU usando Agua. Las Ruedas Hidráulicas Mecánicas se pueden apilar."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "267A6D71762358B4"
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "0CF32C628BC281B4"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "&l&fRueda Hidráulica Mecánica"			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["267A6D71762358B4"]
+			description: ["Solo una versión más grande de la rueda hidráulica mecánica. Ocupa más &b&lespacio&r&r, pero genera más &l&dSU&r&r."]			disable_toast: true
+			id: "65B857FA330BFE9D"
+			shape: "square"
+			tasks: [{
+				id: "300F4C242E259221"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			title: "Rueda hidráulica grande &l&f"			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["072E7E6E20BF3261"]
+			description: ["Permite al jugador conectar SU (unidades de tensión) con mayor fuerza a áreas. También permite aumentar la velocidad de rotación con un truco."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "3C4A38FD7EAB4B5B"
+			shape: "square"
+			size: 1.0d
+			tasks: [
+				{
+					id: "559DA1510E9EDE73"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "1F550504750F79EB"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			title: "&l&fLos engranajes"			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C4A38FD7EAB4B5B"]
+			description: ["Permite al jugador cambiar fácilmente la dirección &c&l&r&r de los ejes en el proceso invirtiendo la rotación misma."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "3FEAD42EB8E56FDB"
+			shape: "square"
+			tasks: [
+				{
+					id: "05DBBC3A0C400BF1"
+					item: "create:gearbox"
+					type: "item"
+				}
+				{
+					id: "6B8F7932B6140859"
+					item: "create:vertical_gearbox"
+					type: "item"
+				}
+			]
+			title: "&l&fCajas de Transmisión"			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["66D897C8E769F0D4"]
+			description: [
+				"Un &4&lcrucial&r&r Bloque usado para crear muchos objetos nuevos. También permite &e&lcubrir &r&r ejes, transportadores, engranajes."				""
+				"Rareza - &a&lcomunes&r&r."			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			id: "5480A1815D0641A9"
+			tasks: [{
+				id: "5975EAB4B75CD377"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			title: "&l&fRevestimiento de Andesita"			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5480A1815D0641A9"]
+			description: ["Los Depósitos se utilizan para &6&lalmacenar&r&r objetos hasta un apilamiento y permitir fácilmente que sean presionados,"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "6795ED9DA55114D8"
+			shape: "square"
+			tasks: [{
+				id: "23C9062CDBCA29B0"
+				item: "create:depot"
+				type: "item"
+			}]
+			title: "&l&fDepósito"			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5480A1815D0641A9"]
+			description: ["La prensa mecánica permite presionar abajo aleaciones en &9&lplacas&r&r. Estas placas son ampliamente utilizadas en todo el mod Crear."]			hide_until_deps_complete: true
+			id: "1015F0B0B2398767"
+			shape: "square"
+			tasks: [{
+				id: "6FD89BAB6D54D173"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "&l&fPrensa Mecánica"			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["66D897C8E769F0D4"]
+			description: ["La &a&lmás barato&r&r y &c&lmás rápido&r&r forma de adquirir unidades de estrés al principio del juego. Consume &6&lhambre&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "1EF6E9D428C5638D"
+			shape: "square"
+			tasks: [{
+				id: "411CA5B5E4426FD6"
+				item: "create:hand_crank"
+				type: "item"
+			}]
+			title: "&l&fManivela"			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3FEAD42EB8E56FDB"]
+			description: ["Posee muchas interesantes &6&lmecánicas&r&r. Permite al Jugador conectar SU de forma más fácil &l&a&r&r que utilizando otros medios."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "0A85A110ADB75CEE"
+			shape: "square"
+			tasks: [{
+				id: "0BF6A2E87DCAD7F9"
+				item: "create:encased_chain_drive"
+				type: "item"
+			}]
+			title: "&l&fTransmisión por cadena"			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3FEAD42EB8E56FDB"]
+			description: ["Cuando recibe una señal de Redstone &4&ldetiene&r&r Todos los SU transportados desde él."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "6579B2B259C0B74E"
+			shape: "square"
+			tasks: [{
+				id: "606692B98FE49AC4"
+				item: "create:clutch"
+				type: "item"
+			}]
+			title: "&l&fEmbrague"			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3FEAD42EB8E56FDB"]
+			description: ["Al recibir una señal de Redstone &2&linvierte&r&r la rotación del eje."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "22671150833A3D2F"
+			shape: "square"
+			tasks: [{
+				id: "7F29AB5F90964C20"
+				item: "create:gearshift"
+				type: "item"
+			}]
+			title: "&l&fCaja de Cambios"			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3FEAD42EB8E56FDB"]
+			description: ["Cuando recibe una señal de redstone, &a&lacelera&r&r los mecanismos de cadena conectados a ella."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "517912FFE28D99F7"
+			shape: "square"
+			tasks: [{
+				id: "4BAEB72D799E8DFD"
+				item: "create:adjustable_chain_gearshift"
+				type: "item"
+			}]
+			title: "&l&fCadena de Transmisión Ajustable"			x: -5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1EF6E9D428C5638D"]
+			description: ["Permite al jugador &e&ltriturar&r&r ciertos objetos en el juego temprano."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7A43462D4A82A120"
+			shape: "square"
+			tasks: [{
+				id: "248D96A3921FFB69"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "&lMuela&f"			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1015F0B0B2398767"]
+			description: ["La sierra mecánica puede &3&lcortar&r&r árboles bajo y &5&ldespojar&r&r troncos. Tú puedes utilizar la característica de corte de maderas con una grieta manual en el juego temprano para grandes y abundantes cantidades de troncos."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "2ED1BB803F41D1F7"
+			shape: "square"
+			tasks: [{
+				id: "0F3A9DE65AF28E9C"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			title: "&lSierra Mecánica&f"			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1015F0B0B2398767"]
+			description: ["El taladro mecánico rompe Bloques frente a él. Se puede usar con Roca &5&lfarms&r&r, &7&lmining drills&r&r y en muchos más lugares."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "26791D9434EF1F57"
+			shape: "square"
+			tasks: [{
+				id: "01BE345DC1063D44"
+				item: "create:mechanical_drill"
+				type: "item"
+			}]
+			title: "&l&fTaladro Mecánico"			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1015F0B0B2398767"]
+			description: ["Útil para crear granjas de cultivos automáticas &2&l&r&r. Solo puede cosechar cultivos completamente crecidos."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "03530272026F271E"
+			shape: "square"
+			tasks: [{
+				id: "090E7F69AD09AC9D"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			title: "&l&fCosechadora Mecánica"			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5480A1815D0641A9"]
+			description: ["El rodamiento mecánico es lo que permite que los molinos de viento, granjas de cultivos y granjas de árboles &5&lfuncion&r&r, ya que permite al artefacto animado &6&lgirar&r&r y proporcionar SU a los aserraderos, cosechadoras mecánicas y desplegadores del artefacto animado."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7ACE6B2F455ADD34"
+			shape: "square"
+			tasks: [{
+				id: "59C469D7B893C48A"
+				item: "create:mechanical_bearing"
+				type: "item"
+			}]
+			title: "&lRodamiento Mecánico&f"			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1015F0B0B2398767"]
+			description: ["El ventilador revestido permite empujar o tirar objetos a través de aire. También puede empujar partículas de lava, de hoguera, de hoguera de alma, y de agua sobre objetos, permitiéndoles &a&lchange&r&r, &6&lcook&r&r o &b&lwash&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "77E664F05F01B731"
+			shape: "square"
+			tasks: [{
+				id: "6FA58779142961E4"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			title: "&l&fVentilador Revestido"			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["66D897C8E769F0D4"]
+			description: ["La cinta puede usarse para &a&lCopiar a&r&r Objetos y &3&lautomatizar&r&r ciertos ciclos como el crafteo de varas de blaze."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "75BB8E10D3218976"
+			shape: "square"
+			tasks: [{
+				id: "1EB0C9745DAF2102"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			title: "&lCinta Mecánica&f"			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["66D897C8E769F0D4"]
+			description: ["El mejor &c&lamigos&r&r de un usuario de mod Crear. Permite agarrar, rotar objetos desde el 〖"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "356288EE9AFE10D9"
+			shape: "square"
+			tasks: [{
+				id: "2CB792B03F10FB5A"
+				item: "create:wrench"
+				type: "item"
+			}]
+			title: "&l&fLlave Inglesa"			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["356288EE9AFE10D9"]
+			description: ["Las gafas juegan un papel crucial en la gestión de tu SU y en la visualización de propiedades especiales de ciertos bloques. Si miras un bloque que usa SU, mostrará cuánto &9&lusa&r&r. Lo mismo ocurre al ver cuánto genera una rueda hidráulica mecánica o un motor de vapor &2&lhacer&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "3515E0CE2A2744DF"
+			shape: "square"
+			tasks: [{
+				id: "00219A3262A8F0DE"
+				item: "create:goggles"
+				type: "item"
+			}]
+			title: "&lGafas del Ingeniero&f"			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66D897C8E769F0D4"]
+			description: ["Utilizado para &4&ltransportar&r&r objetos desde o en contenedores como cofres, bóvedas y demás."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "74FC4BD8A9E30B70"
+			shape: "square"
+			tasks: [{
+				id: "090105D23602E1EA"
+				item: "create:andesite_funnel"
+				type: "item"
+			}]
+			title: "&l&fEmbudo de Andesita"			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["74FC4BD8A9E30B70"]
+			description: ["Permite al jugador dividir los objetos en una cantidad de cintas."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "4F828965B3D1F3CD"
+			shape: "square"
+			tasks: [{
+				id: "1EB24F2EFD0EC23D"
+				item: "create:andesite_tunnel"
+				type: "item"
+			}]
+			title: "&l&fTúnel de Andesita"			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7ACE6B2F455ADD34"]
+			description: ["Los chasis lineales son el &4preffered&r Bloque utilizado para crear artefactos animados en movimiento, ya que permite &a&lconexiones fáciles&r&r o incluso &2&lpegado&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "007E607D66302CC1"
+			shape: "square"
+			tasks: [{
+				id: "27252BFA4E973BF4"
+				item: "create:linear_chassis"
+				type: "item"
+			}]
+			title: "&lChasis Lineal&f"			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7ACE6B2F455ADD34"]
+			description: ["Un componente vital para la creación de un &b&lwindmill&r&r. El Molino de Viento es un artefacto animado de generación SU &6&lmid-tier&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "4A5B7D65AB8CD5EA"
+			shape: "square"
+			tasks: [{
+				id: "2E126F236768A4A9"
+				item: "create:white_sail"
+				type: "item"
+			}]
+			title: "&lVela de Molino&f"			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3515E0CE2A2744DF"]
+			description: ["Pegamento es &4&lcrucial&r&r para hacer artefactos animados. Sin él, los bloques no podrán estar &e&lconectados&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7B3356B25E17AD4A"
+			shape: "square"
+			tasks: [{
+				id: "0F8AD66B4C1536C6"
+				item: {
+					Count: 1
+					id: "create:super_glue"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&l&fPegamento"			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1015F0B0B2398767"]
+			description: ["El mezclador permite la creación de &e&lnueva&r&r Objetos, aleaciones y demás. Está bien combinado con una &7&lCuenca&r&r y un quemador de &6&lblaze&r&r para más Calor."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "1550F072927B2583"
+			shape: "square"
+			tasks: [{
+				id: "0941EBDFDF876A99"
+				item: "create:mechanical_mixer"
+				type: "item"
+			}]
+			title: "&l&fMezcladora Mecánica"			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6795ED9DA55114D8"]
+			description: ["Las cuencas se utilizan para &2&lcomprimir&r&robjetos o para &2&lcrear&r&rnuevos recursos con la mezcladora mecánica."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "69BAB7CFE6D69ABF"
+			shape: "square"
+			tasks: [{
+				id: "1C88D74D519889FA"
+				item: "create:basin"
+				type: "item"
+			}]
+			title: "&l&fCuenca"			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["69BAB7CFE6D69ABF"]
+			description: ["Los ductos se utilizan para transportar rápidamente &5&ltransport&r&r objetos desde un cofre a otro. Un ducto básico puede producir 16 objetos por ciclo."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "25B67B43FDDF67B1"
+			shape: "square"
+			tasks: [{
+				id: "6E30E9D800C99AEE"
+				item: "create:chute"
+				type: "item"
+			}]
+			title: "&l&fDucto"			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7B3356B25E17AD4A"]
+			description: ["Se necesita la mesa para subir esquemas a un vacío &9&lesquema&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "2FB53333D4FECA85"
+			shape: "square"
+			tasks: [{
+				id: "41BC9260646B705E"
+				item: "create:schematic_table"
+				type: "item"
+			}]
+			title: "&l&fTabla de Esquemas"			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FB53333D4FECA85"]
+			description: ["Usando la &2&ltable&r&r, tú puedes cargar el esquema en este esquema vacío."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "112EF383214743AC"
+			shape: "square"
+			tasks: [{
+				id: "403F086A5F82ED89"
+				item: "create:empty_schematic"
+				type: "item"
+			}]
+			title: "&l&fEsquema Vacío"			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2FB53333D4FECA85"]
+			description: ["La única manera de &5&lcrear&r&r un esquema es usar un esquema y pluma."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "5EE6253F47E363C8"
+			shape: "square"
+			tasks: [{
+				id: "6B9A0D2480AA1ADF"
+				item: "create:schematic_and_quill"
+				type: "item"
+			}]
+			title: "&l&fEsquema y Pluma"			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FB53333D4FECA85"]
+			description: ["El cañón es lo que construye estructuras desde un esquema. Se requiere un &6&lcofre&r&r en el costado del cañón con recursos para que funcione. El cañón utiliza &7&lpólvoras&r&r como combustible. También puedes insertar un &e&lportapapeles&r&r para obtener los requisitos de recursos para la construcción."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "6A62886441509DC2"
+			shape: "square"
+			tasks: [{
+				id: "4EE5B540B143556F"
+				item: "create:schematicannon"
+				type: "item"
+			}]
+			title: "&lEsquematicañón&f"			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1015F0B0B2398767"]
+			description: ["Las bóvedas son esenciales para almacenar &6&lmassive&r&r cantidades de objetos"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "12B990A5E49D73DB"
+			shape: "square"
+			tasks: [{
+				id: "540A38EA089AC5D1"
+				item: "create:item_vault"
+				type: "item"
+			}]
+			title: "&l&fBóveda de Objetos"			x: -2.0d
+			y: 5.0d
+		}
+	]
+	title: "Create - Edad Andesita"}

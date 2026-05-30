@@ -1,0 +1,503 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "close_combat_weapons"
+	group: "6F2ACED910A7F066"
+	icon: {
+		Count: 1
+		id: "marbledsmelees:fire_axe"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "1DCF0F3086070045"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Aproximadamente tallado del árbol más cercano y mantenido unido por la pura determinación &d&l&r&r. No te ganará ningún duelo contra los horrores que yacen en las tierras, pero es mejor que agitar tus manos desnudas &4&l&r&r."]			disable_toast: true
+			id: "0BCB004FA6A01BF8"
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "69ABBAB92DA49D85"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0BCB004FA6A01BF8"]
+			description: ["Un paso más resistente que los palos llenos de astillas &r&r, esta hoja está mellada, pesada e innegablemente confiable &r&r. No cortará limpiamente, pero &e&lcumplirá la tarea &r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "6D15A626155B0D6A"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "24A46120D795EA0C"
+				item: {
+					Count: 1
+					id: "minecraft:stone_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D15A626155B0D6A"]
+			description: ["Forjada con propósito y afilada con intención, esta hoja lleva un peso real y una promesa real. El hierro frío muerde más profundo que la madera o la piedra, dándote una probabilidad de lucha."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "5407B87CFE190230"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "1AB95B8D03F77115"
+				item: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5407B87CFE190230"]
+			description: ["Forjado con &b&ldiamante raro y cristalino&r&r, &4&lesta hoja desata un poder afilado y confiable&r&r. Su filo &8&lmantiene su fuerza incluso contra enemigos más resistentes&r〖1"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "1D9368A135D2BF82"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "5983500700AC78A8"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D9368A135D2BF82"]
+			description: ["Forjada de &0&lantiguos lingotes de Netherita&r&r, esta hoja es &6&lpesada, oscura e increíblemente resistente&r&r. Su filo &c&lse mantiene afilado tanto por el fuego como por la batalla&r&r, lo que lo convierte en un arma digna de cualquier aventurero experimentado."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "632C6A0D7C953F3B"
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "6E6740EA86BDD111"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D15A626155B0D6A"]
+			description: ["Un simple bate de madera construido para el campo, ahora reutilizado para la supervivencia. &2&lLigero,&r&r &1&lrápido&r&r, y &8&lconfiable cuando Tú necesitas un golpe limpio.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "27575A44C72B2124"
+			shape: "diamond"
+			tasks: [{
+				id: "33B7DA4DCDC71110"
+				item: {
+					Count: 1
+					id: "marbledsmelees:baseball_bat"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["27575A44C72B2124"]
+			description: ["Un murciélago clásico &4&lenvuelto en cruel alambre de púas&r&r. &d&lBalancea más fuerte&r&r, &c&lgolpea más fuerte&r&r, y &0&ldeja una marca que ningún zombi olvide&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7E10A503FF9542BD"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "3AE53D0E996A79AD"
+				item: {
+					Count: 1
+					id: "marbledsmelees:barbed_baseball_bat"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7E10A503FF9542BD"]
+			description: ["Un &8&lmurciélago metálico reforzado &r&r construido para la fuerza más de la destreza. Su peso sólido proporciona un impacto satisfactorio &e&l, &r&rperfecto para despejar el espacio cuando las cosas están demasiado cerca&r&r."]			disable_toast: true
+			id: "11C45FAEB1609B48"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "7BF898A141C2E74A"
+				item: {
+					Count: 1
+					id: "marbledsmelees:steel_baseball_bat"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6D15A626155B0D6A"]
+			description: ["Una &d&lpesada llave inglesa industrial&r&r que alguna vez estuvo destinada para plomería. Su &8&lpeso y empuñadura&r&r la hacen sorprendentemente efectiva para... otros tipos de problemas."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "04F893821EE25CA7"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "32B58F38C771A197"
+				item: {
+					Count: 1
+					id: "marbledsmelees:pipe_wrench"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04F893821EE25CA7"]
+			description: [
+				"Una &4&lherramienta dependable&r&r para abrir puertas o cerrarlas ante amenazas. &6&lRobusto&r&r, &e&lsimple&r&r, y &0&l&lsiempre listo para el trabajo.&r&r"				"&r"
+			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			id: "65A82EE957B36F56"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "6105C2AA1867E77C"
+				item: {
+					Count: 1
+					id: "marbledsmelees:crowbar"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6D15A626155B0D6A"]
+			description: ["Herramienta de control de multitudes de emisión Estándar. &a&lLigera&r&r, &9&lresistente&r&r, y &c&lconfiable para golpes rápidos&r&r cuando Tú necesitas precisión sobre poder."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "71C6AC86F14F04D5"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "66646D154F5A8E18"
+				item: {
+					Count: 1
+					id: "marbledsmelees:police_baton"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D9368A135D2BF82"]
+			description: ["Una vez una simple señal de tráfico, ahora un instrumento contundente de advertencia&r&r.&l &3Pesado y torpe&r&r, es &7&lperfecto para asegurarse de que lo que venga aprenda a detenerse—permanentemente.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "637B7EE4D16DC0A3"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "3AC0C84D4878D759"
+				item: {
+					Count: 1
+					id: "marbledsmelees:stop_sign"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.75d
+			y: -1.5d
+		}
+		{
+			dependencies: ["637B7EE4D16DC0A3"]
+			description: ["Un martillo masivo construido para romper concreto, ahora rompiendo... otras cosas. &6&lLento de balancear&r&r, pero &4&l&ldevastador cuando aterriza.&r&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7A7C845473EF31E0"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "2D8C25787BC71C2B"
+				item: {
+					Count: 1
+					id: "marbledsmelees:sledgehammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.75d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1D9368A135D2BF82"]
+			description: ["Un hacha pequeña, equilibrada, diseñada para &2&lcombate de Cerrar&r&r. &c&lLigero&r&r, &6&lafilado&r,&r y sorprendentemente versátil cuando el caos llama.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "59A26BFCA800F84A"
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				id: "4B1362D66A97845E"
+				item: {
+					Count: 1
+					id: "marbledsmelees:tomahawk"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["59A26BFCA800F84A"]
+			description: [
+				"Originalmente destinado a emergencias, ahora &c&ldestinado a la supervivencia&r&r. &8&lPesado&r,&r &b&lafilado&r&r y &6&lperfecto para despejar obstáculos o enemigos."				"&r&r"
+			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			id: "3582C95413D21B39"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "095758515F02CA4A"
+				item: {
+					Count: 1
+					id: "marbledsmelees:fire_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3582C95413D21B39"]
+			description: ["Una interpretación contemporánea de una herramienta clásica. &1&lDuradera&r&r,&5 &lbien equilibrada&r&r, y &8&ldiseñada para cortar eficientemente—ya sea madera o algo menos inocente.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "6B24C823436C25AB"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "2A5BF41FC57DEDA1"
+				item: {
+					Count: 1
+					id: "marbledsmelees:modern_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 12.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5407B87CFE190230"]
+			description: ["Una hoja corta, 〖"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "1C6FDADEA7909A74"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "3765715B2FF7E529"
+				item: {
+					Count: 1
+					id: "marbledsmelees:tanto"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.7d
+		}
+		{
+			dependencies: ["1C6FDADEA7909A74"]
+			description: ["Una &8&lhoja curva forjada finamente&r&r con un &9&lcorte limpio y seguro&r&r &6&lconfiado&r&r.&3 &lEquilibrado y afilado&r&r, recompensa la habilidad con un poder de rebanado sin igual."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7251A696BC0DA190"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "365B6AC5091E20AD"
+				item: {
+					Count: 1
+					id: "marbledsmelees:katana"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5407B87CFE190230"]
+			description: ["Una sierra tosca alguna vez destinada para Huesos, ahora reutilizada para la supervivencia. &4&lLento y brutal,&r&res más acerca de &a&ldejar una marca que la delicadeza.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "3D3BFB45C699D843"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "74BB34C2665D3FF1"
+				item: {
+					Count: 1
+					id: "marbledsmelees:bone_saw"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3D3BFB45C699D843"]
+			description: ["Una hoja ancha y afilada diseñada para &2&labrir paso a través de la densa vegetación&r&r o algo peor.&c&l Ligero&r&r,&l&3 letal&r&r, y &a&lperfecto para despejar un camino&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7E1D23875B6C5C5D"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "2DE5A4F0C0B097AA"
+				item: {
+					Count: 1
+					id: "marbledsmelees:machete"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5407B87CFE190230"]
+			description: ["Forjada de acero sólido &1&l&r&r, esta espada es &l&cconfiable y afilada &r&r. Lo suficientemente fuerte para &6&lmantener su filo contra los vivientes y los infectados.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "7FFEC8B3D3FBE25A"
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "12D152286553D7C9"
+				item: {
+					Count: 1
+					id: "mcore:steel_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7FFEC8B3D3FBE25A"]
+			description: ["&0&lLigero, pero increíblemente fuerte,&r&resta espada &6&lcorta con precisión&r&r y resiste donde otros se doblarían. Un &l&darma para aquellos que exigen lo mejor.&r&r"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "2DF5D939F5FEACB6"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "6A10A7CD38AAB578"
+				item: {
+					Count: 1
+					id: "mcore:titanium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.5d
+		}
+	]
+	title: "Armas de Combate Cuerpo a Cuerpo"}

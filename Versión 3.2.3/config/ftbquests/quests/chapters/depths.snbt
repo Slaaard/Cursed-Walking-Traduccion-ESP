@@ -1,0 +1,585 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "depths"
+	group: "3F44A23A6891B87A"
+	id: "7FCE33F5E9B62B58"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["258E330EF5A04021"]
+			description: ["&l&oLas Profundidades es un área de contenido final, llena de muchos secretos por descubrir...&r&r"]			id: "6939F1F14E689BF7"
+			size: 2.0d
+			subtitle: "&o&l&4Para escapar, construye hasta Y256"			tasks: [{
+				dimension: "the_deeper_void:void_dimension"
+				icon: "minecraft:deepslate"
+				id: "2C0AFED44507B15B"
+				title: "Descenso a la Nada"				type: "dimension"
+			}]
+			title: "&o&lDescenso a..."			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			description: ["&o&l¿Qué estaban investigando...?"]			disable_toast: true
+			icon: "the_deeper_void:labolatory_block_2"
+			id: "6D07D6F4E0D525DE"
+			size: 1.0d
+			subtitle: "&o&lEncontrados en la superficie"			tasks: [{
+				icon: "the_deeper_void:labolatory_block"
+				id: "4A9A1AEA00CB1F4C"
+				structure: "the_deeper_void:lab"
+				title: "&o&lLaboratorio"				type: "structure"
+			}]
+			title: "Laboratorio Desolado"			x: -5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			description: ["&o&lUtilizado para extraer minerales en una pequeña escala... ahora perdido en el tiempo"]			disable_toast: true
+			icon: {
+				Count: 1
+				id: "the_deeper_void:tungsten_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "525FC8E20ABBDA10"
+			size: 1.0d
+			subtitle: "&o&lEncontrados en la superficie"			tasks: [{
+				icon: {
+					Count: 1
+					id: "the_deeper_void:tungsten_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "2631194A8A506172"
+				structure: "the_deeper_void:mineshaft"
+				title: "Galería de Minas &o&l"				type: "structure"
+			}]
+			title: "&o&l&5Minas de Tiempo Perdido"			x: -10.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			description: ["&o&lDespués de encontrar enormes yacimientos minerales, la compañía minera OME estableció operaciones de excavación en las Profundidades."]			disable_toast: true
+			hide_dependent_lines: true
+			icon: "minecraft:cobbled_deepslate"
+			id: "78F594F9C86E5F48"
+			size: 1.0d
+			subtitle: "&o&lEncontrados en la superficie"			tasks: [{
+				icon: "minecraft:cobbled_deepslate"
+				id: "1F38CE2542088C45"
+				structure: "the_deeper_void:quarry"
+				title: "Cantera"				type: "structure"
+			}]
+			title: "Cantera Olvidada"			x: -8.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			description: [""]
+			disable_toast: true
+			icon: "feralzombie:feral_zombie_spawn_egg"
+			id: "2E179B2C2CB9D36F"
+			subtitle: "&o&l&4Derrota a los habitantes de este Ubicar."			tasks: [
+				{
+					entity: "mutantmonsters:mutant_zombie"
+					icon: "mutantmonsters:mutant_zombie_spawn_egg"
+					id: "790433367B6E773C"
+					title: "Zombi Mutante"					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "feralzombie:feral_zombie"
+					icon: "feralzombie:feral_zombie_spawn_egg"
+					id: "33AB744D5042EC65"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "feralzombie:drone_zombie"
+					icon: "feralzombie:drone_zombie_spawn_egg"
+					id: "1DC6B0353A5823F0"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Aversos al &lPeligro"			x: -11.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			disable_toast: true
+			id: "6E9F501A9AF7D4A4"
+			subtitle: "Mineral poco común de las profundidades"			tasks: [
+				{
+					id: "4D886848616F972E"
+					item: "the_deeper_void:raw_tungsten"
+					type: "item"
+				}
+				{
+					id: "263E8174860E3936"
+					item: "the_deeper_void:tungsten_ingot"
+					type: "item"
+				}
+			]
+			title: "&o&lTungsteno"			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["23B4A7D223B0BA35"]
+			disable_toast: true
+			id: "68269CE4B482897C"
+			shape: "rsquare"
+			subtitle: "Encontrado en columbita generando por debajo de la Y-32"			tasks: [{
+				id: "13741B3BD3A686DB"
+				item: "the_deeper_void:rhenium"
+				type: "item"
+			}]
+			title: "&o&lRenio"			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			disable_toast: true
+			id: "23658ECB47A148F5"
+			subtitle: "&o&l&5Alcanzar los mejores recursos de las Profundidades no es fácil; uno debe descender a las partes más profundas para poder recolectarlos."			tasks: [{
+				dimension: "the_deeper_void:void_dimension"
+				id: "0E68EE4D40479C43"
+				ignore_dimension: false
+				position: [I;
+					0
+					-51
+					0
+				]
+				size: [I;
+					9999999
+					3
+					9999999
+				]
+				title: "&o&l&3Descender por debajo de Y -48"				type: "location"
+			}]
+			title: "&o&lBoleto de solo ida"			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["23658ECB47A148F5"]
+			description: [
+				"&o&lEl rutilo es un mineral que se genera en las partes más profundas de las Profundidades. Tú puedes triturarlo para obtener cuarzo y titanio.&r&r"				""
+				"&4&o&lTambién se utiliza para crear defensas de alto nivel y el núcleo de energía.&r"			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			id: "0741D1F1C161222C"
+			shape: "rsquare"
+			subtitle: "Encuentra &o&lRutilo"			tasks: [
+				{
+					id: "5E02198ECB132426"
+					item: "the_deeper_void:raw_rutile"
+					type: "item"
+				}
+				{
+					icon: "the_deeper_void:rutile_ore"
+					id: "3FB3C08EA38DDE8C"
+					observe_type: 0
+					timer: 0L
+					title: "&o&lObserva: Mineral de Rutilo"					to_observe: "the_deeper_void:rutile_ore"
+					type: "observation"
+				}
+			]
+			title: "Misión Suicidio"			x: -6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6012CCF52E570FE2"]
+			description: ["La refinería se utiliza para refinar materiales que se usan en armas de fuego de fin de juego. &lLa refinería también necesita ser alimentada con una célula de combustible.&r"]			disable_toast: true
+			icon: "the_deeper_void:void_refinery_control_pad"
+			id: "23B4A7D223B0BA35"
+			shape: "rsquare"
+			size: 2.0d
+			subtitle: "&o&lRefinación"			tasks: [
+				{
+					count: 5L
+					id: "56714DD756F75673"
+					item: "the_deeper_void:void_refinery_casing"
+					type: "item"
+				}
+				{
+					id: "06FDF45995B12FF1"
+					item: "the_deeper_void:void_refinery_control_pad"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "51895A330E386C0E"
+					item: { Count: 8, id: "the_deeper_void:void_refinery_pressure_tank" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "6F7947CC1183D290"
+					item: { Count: 9, id: "the_deeper_void:void_refinery_bottom_casing" }
+					type: "item"
+				}
+			]
+			title: "Refinando Materiales"			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68269CE4B482897C"]
+			disable_toast: true
+			id: "54E09F2C311AD944"
+			subtitle: "&o&l&5Utilizado en recetas de armas de fuego"			tasks: [{
+				id: "641C6C26E222BCB2"
+				item: "the_deeper_void:tungsten_rhenium_alloy"
+				type: "item"
+			}]
+			title: "&o&lAleación de Tungsteno-Renio"			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["68269CE4B482897C"]
+			disable_toast: true
+			id: "4FAACEE060D4CF88"
+			subtitle: "&o&l&5Utilizado en recetas de armas de fuego"			tasks: [{
+				id: "74BC8F1035210496"
+				item: "the_deeper_void:titanium_rhenium_alloy"
+				type: "item"
+			}]
+			title: "&o&l&7Aleación de Titanio y Renio"			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["68269CE4B482897C"]
+			description: [""]
+			disable_toast: true
+			id: "2DEC0D5B2668231E"
+			subtitle: "&o&l&5Usado en las mejores armas de fuego"			tasks: [{
+				id: "6CE45B577D9EB3EB"
+				item: "the_deeper_void:netherite_rhenium_alloy"
+				type: "item"
+			}]
+			title: "&o&lLos mejores de los mejores"			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D07D6F4E0D525DE"]
+			description: [""]
+			disable_toast: true
+			id: "2EDEA741C802B808"
+			subtitle: "&o&l&5Objeto semi-raro encontrado en laboratorio"			tasks: [{
+				id: "35B13B867A4636DC"
+				item: "the_deeper_void:sealed_box"
+				type: "item"
+			}]
+			title: "Sellado en &o&l"			x: -5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6E9F501A9AF7D4A4"]
+			description: ["&o&lEstas herramientas son tan fuertes como el diamante, sin embargo, el tungsteno es mucho más común que los diamantes."]			disable_toast: true
+			id: "4444E3A1AE1E2CAC"
+			subtitle: "Craftear herramientas de tungsteno &o&l"			tasks: [
+				{
+					id: "7C2823845ED5E510"
+					item: {
+						Count: 1
+						id: "the_deeper_void:tungsten_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2017D0F42F488435"
+					item: {
+						Count: 1
+						id: "the_deeper_void:tungsten_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "08B14A7FB96A8620"
+					item: {
+						Count: 1
+						id: "the_deeper_void:tungsten_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "234608466B0F4001"
+					item: {
+						Count: 1
+						id: "the_deeper_void:tungsten_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Armería de Tungsteno"			x: -7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4FAACEE060D4CF88"]
+			description: ["&c&lTú no recibirás daño por caída al usarlo.&r&r"]			disable_toast: true
+			id: "56D6254756313F87"
+			subtitle: "&o&l&5Los Propulsores te permiten dejar fácilmente las Profundidades. Ubícalos apuntando hacia arriba, párate sobre ellos, y luego ¡Haz Clic! (También necesitan ser activados con Redstone)."			tasks: [{
+				id: "5B8807F217520C8D"
+				item: "the_deeper_void:thruster"
+				type: "item"
+			}]
+			title: "&o&lEscape fácil"			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["54E09F2C311AD944"]
+			disable_toast: true
+			id: "5C9492D4261A0606"
+			subtitle: "&o&lGracias Terribles acelera el proceso de refinamiento; ubícalo en el cuadrado de la esquina inferior izquierda."			tasks: [{
+				id: "177893041074512C"
+				item: "the_deeper_void:speed_upgrade_lvl_2"
+				type: "item"
+			}]
+			title: "&o&lUsa tungsteno para obtener más tungsteno"			x: 2.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"&lTú experimentarás presión al bajar de Y -32, para monitorear tu nivel de presión, craftea un &2manómetro de presión&r.&r"				""
+				"&lLas Profundidades son muy vertical y ásperas, similar a Nether. Tú necesitarás una forma de mitigar daño por caída.&r"				""
+				"&5&lTú puedes reducir los efectos de presión con una máscara de gas; cualquiera servirá.&r&r"			]
+			disable_toast: true
+			id: "2D8D6FD2E7CA9F50"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "&o&lObjetos Necesarios"			tasks: [
+				{
+					advancement: "the_deeper_void:extreme_pressure"
+					criterion: ""
+					icon: "the_deeper_void:pressure_gauge"
+					id: "0053E36F6F0C0CF6"
+					title: "Mecánica de Presión"					type: "advancement"
+				}
+				{
+					id: "6C75F5FF5347A7E8"
+					item: {
+						Count: 1
+						id: "marbledsarsenal:cm6m_gas_mask"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5242BA7D148B5A27"
+					item: {
+						Count: 1
+						id: "vc_gliders:paraglider_wood"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&o&l&4Antes de que te vayas..."			x: -14.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&lEncuentra un mapa dentro de una estructura abandonada en algún lugar [No una ciudad]&r, síguelo hasta su destino y atraviesa la mina."				""
+				"&4&lENCUENTRA LA SALA DE PERFORACIÓN.&r&r"			]
+			id: "258E330EF5A04021"
+			size: 2.0d
+			subtitle: "&o&l¿Es este donde todo comenzó...?"			tasks: [{
+				icon: "create:industrial_iron_block"
+				id: "021AE65AD2C79E54"
+				structure: "jeffs_cursed_walking_structures:teleporter"
+				title: "Salones Embrujados"				type: "structure"
+			}]
+			title: "&o&lSalones Embrujados"			x: -12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			id: "6012CCF52E570FE2"
+			size: 2.0d
+			subtitle: "Combustible para la refinería"			tasks: [{
+				id: "7D9C7A1A7FB24F4D"
+				item: "the_deeper_void:refinery_fuel_cell"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			id: "2A68C73E1BDB7005"
+			subtitle: "&o&lTú puedes minar y triturar cristales para obtener algunos recursos, sin embargo es mucho menos efectivo que simplemente minar minerales regulares."			tasks: [
+				{
+					id: "7B30550A1CDCBB7B"
+					item: "the_deeper_void:tungsten_crystal"
+					type: "item"
+				}
+				{
+					id: "5069EC9F36375A6A"
+					item: "the_deeper_void:zinc_crystal"
+					type: "item"
+				}
+				{
+					id: "0926611C37E41497"
+					item: "the_deeper_void:razorback_crystal"
+					type: "item"
+				}
+				{
+					id: "26929391AC2B36C2"
+					item: "the_deeper_void:titanium_crystal"
+					type: "item"
+				}
+				{
+					id: "65408C47AD7DB3BC"
+					item: "the_deeper_void:void_crystal"
+					type: "item"
+				}
+			]
+			title: "&o&lMedidas Desesperadas II"			x: -9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			description: ["&lTú puedes encontrar bayas de las Profundidades en árboles en el bioma del lago de las Profundidades, y bayas de azufre que crecen en arbustos de azufre en el bioma de las fuentes sulfúricas de la Primavera&r"]			id: "5686F96510332148"
+			subtitle: "&o&l¿Sin comida? Intenta encontrar estos."			tasks: [
+				{
+					id: "589D4C7C0D73EF65"
+					item: "the_deeper_void:sulfur_berry"
+					type: "item"
+				}
+				{
+					id: "4C4FA1BC98B6CE41"
+					item: "the_deeper_void:void_berry"
+					type: "item"
+				}
+			]
+			title: "&o&lMedidas Desesperadas I"			x: -10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			description: [""]
+			id: "7C6D9FEFC9327876"
+			subtitle: "&o&lEncontrado en la superficie, solo en el bioma de lagos de las Profundidades"			tasks: [{
+				icon: "minecraft:tinted_glass"
+				id: "46E5ECB77CCBCB5D"
+				structure: "the_deeper_void:escape_tower"
+				title: "&o&lTorre de Escape"				type: "structure"
+			}]
+			title: "Torre Olvidada"			x: -7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			id: "6345C4355E5C68D7"
+			invisible: true
+			size: 2.0d
+			subtitle: "&o&lExplora todos los biomas de Profundidades"			tasks: [
+				{
+					biome: "the_deeper_void:razorback_marsh"
+					icon: "the_deeper_void:razorback_crystal"
+					id: "242B7A811E28ECAB"
+					title: "&o&l&2Pantano de Espalda de Rasca"					type: "biome"
+				}
+				{
+					biome: "the_deeper_void:sulfur_springs"
+					icon: "powderedup:sulfur_dust"
+					id: "408985E04DA0F1D9"
+					title: "&o&l&2Manantiales Sulfúricos"					type: "biome"
+				}
+				{
+					biome: "the_deeper_void:bone_forest"
+					icon: "the_deep_void:rotten_wood"
+					id: "5281312C490E03D6"
+					title: "&o&l&2Bosque Óseo"					type: "biome"
+				}
+				{
+					biome: "the_deeper_void:void_lakes"
+					icon: "the_deep_void:desolate_soil"
+					id: "02EAD9172BADA28F"
+					title: "&o&l&2Profundidades Lagos"					type: "biome"
+				}
+				{
+					biome: "the_deeper_void:death_valley"
+					icon: "minecraft:deepslate"
+					id: "735C8A011ED60C1F"
+					title: "&o&l&2Valle de la Muerte"					type: "biome"
+				}
+				{
+					biome: "the_deeper_void:hills_of_doom"
+					icon: "the_deep_void:deepslate_serrated_stalagmite"
+					id: "3E4DFBFC561FE6E6"
+					title: "&o&l&2Colinas Del Destino"					type: "biome"
+				}
+			]
+			title: "&o&l&4Destinos Turísticos Pesadillescos"			x: -2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0741D1F1C161222C"]
+			id: "1ECA765383D9D2EA"
+			subtitle: "&o&lUtilizado en defensas de alto nivel"			tasks: [{
+				id: "044A6C2F1AE78A8E"
+				item: "kubejs:circuit_board"
+				type: "item"
+			}]
+			title: "Placa de Circuito Regular &o&l"			x: -4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0741D1F1C161222C"]
+			id: "385BAD6AE6CBD663"
+			subtitle: "Ingrediente de crafteo para el núcleo de energía"			tasks: [{
+				id: "12AF0341622ED5EF"
+				item: "kubejs:advanced_circuit_board"
+				type: "item"
+			}]
+			title: "&o&lPlaca de circuito Avanzada"			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0741D1F1C161222C"]
+			id: "1172415742F37001"
+			subtitle: "¡Aplástalo y mira la magia suceder!"			tasks: [{
+				id: "0CED8121C36BF7DD"
+				item: "the_deeper_void:rutile_block"
+				type: "item"
+			}]
+			title: "&o&lPrecioso"			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6939F1F14E689BF7"]
+			icon: "minecraft:red_nether_bricks"
+			id: "042E6DD5D6BF28BD"
+			subtitle: "&o&l&4¿Quién construyó esto, y por qué...?"			tasks: [{
+				icon: "minecraft:red_nether_bricks"
+				id: "596FD52DEFC983A5"
+				structure: "the_deeper_void:ruins_7"
+				title: "&o&l???"
+				type: "structure"
+			}]
+			title: "Resto del Pasado"			x: -4.0d
+			y: -3.5d
+		}
+	]
+	title: "Profundidades"}
