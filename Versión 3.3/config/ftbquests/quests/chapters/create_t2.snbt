@@ -1,0 +1,229 @@
+{
+	autofocus_id: "65854270634E02BC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "create_t2"
+	group: "6DECDEC80935080E"
+	icon: "create:copper_casing"
+	id: "105DF8363556B4E5"
+	images: [
+		{
+			height: 3.0d
+			image: "create:textures/gui/logo.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			height: 1.5d
+			image: "cw:textures/quests/copperage.png"
+			rotation: 0.0d
+			width: 10.0d
+			x: 5.5d
+			y: -2.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["¡Aquí es donde la &6&lcobre&r&r parte de Crear &lbrilla&r!"]			disable_toast: true
+			id: "65854270634E02BC"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "03BD8D0DED33B844"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			title: "&l&fEl inicio de la &6cobre &fera"			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65854270634E02BC"]
+			description: ["Sirve para transportar líquidos &9&l&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "005D8CBFAAAC3057"
+			shape: "square"
+			tasks: [{
+				id: "224637E7C68284E6"
+				item: "create:fluid_pipe"
+				type: "item"
+			}]
+			title: "&lTubería de Fluidos"			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["005D8CBFAAAC3057"]
+			description: ["La única y exclusiva manera de &5&lbombear&r&r los líquidos para que puedan &6&lfluir&r&r a través de las tuberías."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "2C18FFB0671BD89C"
+			shape: "square"
+			tasks: [{
+				id: "27C0F069B69DB47E"
+				item: "create:mechanical_pump"
+				type: "item"
+			}]
+			title: "&lBomba Mecánica"			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2C18FFB0671BD89C"]
+			description: ["Permíteme que tú asignes un líquido &e&lestablecer&r&r que pueda fluir a través de la &c&ltubería&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "32C3427D3104076D"
+			shape: "square"
+			tasks: [{
+				id: "1482E46685EE4AA2"
+				item: "create:smart_fluid_pipe"
+				type: "item"
+			}]
+			title: "&lTubería de Fluidos Inteligente"			x: 0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["2C18FFB0671BD89C"]
+			description: ["Si se coloca en el bucle de tubería, permite al jugador &4&ldetener&r&r el líquido que fluye con un giro de una &a&lválvula&r&r."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "15C1EA04535A6A0A"
+			shape: "square"
+			tasks: [{
+				id: "36840C05B7BBD85C"
+				item: "create:fluid_valve"
+				type: "item"
+			}]
+			title: "&lVálvula de Fluidos"			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["65854270634E02BC"]
+			description: ["Usado para &3&lcrafteo&r&r y &d&lcubrir &r&rlos ejes,"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "15B7B3850624CB2E"
+			shape: "square"
+			tasks: [{
+				id: "12A2C4AA150714E1"
+				item: "create:copper_casing"
+				type: "item"
+			}]
+			title: "&lRevestimiento de Cobre"			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["15B7B3850624CB2E"]
+			description: ["La &e&lúnica&r&r manera de 〖4"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "661D2BDAAD37C6EE"
+			shape: "square"
+			tasks: [{
+				id: "5BDB819441715CB8"
+				item: "create:item_drain"
+				type: "item"
+			}]
+			title: "&lDrenaje de Objeto"			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["65854270634E02BC"]
+			description: ["Un &5&lmulti-bloque&r&r artefacto animado que puede almacenar &9&lfluidos&r&r. Puede crearse en estas dimensiones - 1x(1-32)x1 ; 2x(1-20)x2."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "00C2E808BE242131"
+			shape: "square"
+			tasks: [{
+				id: "57A572B3445583BE"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			title: "&lDepósito de Fluidos"			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00C2E808BE242131"]
+			description: ["Si adjuntado a un &6&ldepósito de fluidos&r&r, proporcionado &c&lcalor&r&r y &b&lagua&r&r producirá SU. Esta es la &a&lmejor&r&r forma de generar grandes cantidades de SU."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "459CCE0D94B2C5E2"
+			shape: "square"
+			tasks: [{
+				id: "5ED9F4DCF4816CE8"
+				item: "create:steam_engine"
+				type: "item"
+			}]
+			title: "&lMotor de Vapor"			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["65854270634E02BC"]
+			description: ["El mejor &6&lfuente de calor〖"]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "50036DD169CCE12E"
+			shape: "square"
+			tasks: [{
+				id: "2FD422EED9F144AD"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["661D2BDAAD37C6EE"]
+			description: ["Los surtidores permiten al jugador &6&lllenar&r&r cubos, botellas con fluidos. Esto puede ser &9&lautomatizado&r&r con cintas."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "6C5BCC525645F0FA"
+			shape: "square"
+			tasks: [{
+				id: "082B665C1EA35EC9"
+				item: "create:spout"
+				type: "item"
+			}]
+			title: "&lSurtidor"			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["661D2BDAAD37C6EE"]
+			description: [
+				"Una interfaz fluida &l&emismo&r&r como"				"Una interfaz de objeto permite &a&lextraer&r&r o &b&lentrada&r&r fluidos desde artefactos animados en movimiento."			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			id: "69B9D426E67184EB"
+			shape: "square"
+			tasks: [{
+				id: "1152B4E28DED371A"
+				item: "create:portable_fluid_interface"
+				type: "item"
+			}]
+			title: "&lInterfaz de Fluidos Portátil"			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["50036DD169CCE12E"]
+			description: ["Usa para &b&lsuper&r&r &6&lCalor&r&rQuemadores de Blaze por un tiempo limitado."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "4521E57182846F75"
+			shape: "square"
+			tasks: [{
+				id: "1783C3A31D19B0EA"
+				item: "create:blaze_cake"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15B7B3850624CB2E"]
+			description: ["Sirve para &6&lllenar&r&r o &2&lextraer&r&r líquidos desde charcas líquidas, océanos, lagos, estanques y demás."]			disable_toast: true
+			hide_until_deps_complete: true
+			id: "6589E35EAC1DFF7E"
+			shape: "square"
+			tasks: [{
+				id: "6A89B4EBD20E3F31"
+				item: "create:hose_pulley"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+	]
+	title: "&7Crear Edad del Cobre"}

@@ -1,0 +1,251 @@
+{
+	autofocus_id: "497DCC912E8336BC"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "guides_and_tips"
+	group: "5DB8156D1FA36322"
+	icon: "createdeco:decal_warning"
+	id: "6F4003AFAB4D1D8D"
+	images: [
+		{
+			height: 0.0d
+			image: "the_deep_void:textures/entities/pure_white.png"
+			rotation: 0.0d
+			width: 10.25d
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			height: 3.5d
+			image: "cw:textures/quests/cwtitle.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			click: "https://discord.gg/nd5f7wZDte"
+			height: 2.0d
+			hover: ["Our Discord is where you can get updates on the modpack and teasers for future updates!"]
+			image: "cw:textures/quests/discord.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			click: "https://wabbanode.com/partner/cursedwalking"
+			height: 1.5d
+			hover: ["Want to play multiplayer? Get a deal on a server now and support me in the process!"]
+			image: "cw:textures/quests/bleh.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 0.1d
+			y: 5.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Un &4&lmordisco&r&r, y tú estás en el &6&lreloj&r&r. Hay una &2&lprobabilidad&r de que los zombis puedan infectar a tú si te golpean."				""
+				"&4&lCuatro&r&r etapas de infección, con &l&7muerte&r&r esperando en el End. Lucha duro, o únete a las filas de los no muertos."				""
+				"Hordas de Zombis atacarán tu ubicación en olas cada &4&l10&r&r días. Prepárate."				""
+				"Tu misión: excavar un refugio seguro, fortificar tus defensas y soportar el implacable caos del apocalipsis zombi."				""
+				"Incluso si tú estás apenas comenzando tu jornada, el reloj está &6&lticando&r&r..."			]
+			disable_toast: true
+			icon: "minecraft:zombie_head"
+			id: "59304AD49DAE43FF"
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&l&4Un mordisco es todo lo que se necesita..."			tasks: [{
+				id: "42D69F26887FC154"
+				title: "¿Me oyes?"				type: "checkmark"
+			}]
+			title: "&l&aSalud"			x: -5.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Los capítulos en este libro de misiones son completamente &b&lopcional&r&r y no obstaculizarán tu progreso si se saltan."				""
+				"Sin embargo, podrías encontrar valiosas &2&lpistas&r&r y &l&2perspectivas&r sobre cómo navegar el modpack dentro de sus páginas"				""
+				"&l&4Las misiones actuales sirven temporal y principalmente como una guía para jugadores inexpertos. La mayoría de ellas serán reestructuradas en una actualización posterior.&r&r"			]
+			disable_toast: true
+			icon: "minecraft:paper"
+			id: "0238953DAF49BF6E"
+			shape: "diamond"
+			size: 4.0d
+			subtitle: "&l&fHola Entorno"			tasks: [{
+				id: "6C46DF6A6707A1A7"
+				title: "¡LÉEME!"				type: "checkmark"
+			}]
+			title: "&l&2¡Léeme!"			x: 0.0d
+			y: 0.0d
+		}
+		{
+			description: ["Los colores de las hierbas y el follaje cambiarán a lo largo del año, y en el &b&linvierno&r&r, las temperaturas cambiarán y permitirán que &lnieve&r caiga en algunos biomas que normalmente no reciben ninguno. Las temporadas también afectan varias otras características, como el crecimiento de los cultivos &2&l&r, &9&lel clima&r, ¡y más!"]			disable_toast: true
+			icon: "sereneseasons:calendar"
+			id: "7AAC6386CE748C3F"
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&l&fEstaciones Serenas"			tasks: [
+				{
+					id: "6E279961CA7A474A"
+					title: "¿Me oyes?"					type: "checkmark"
+				}
+				{
+					id: "269814E54F3167C3"
+					item: "sereneseasons:calendar"
+					type: "item"
+				}
+			]
+			title: "&l&5Temporadas"			x: 3.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Aunque la cura ha sido descubierta, llegó demasiado tarde para salvar a los &4&lcaídos&r&r."				""
+				"La vacuna se fabrica con &l&aflores de Foxweed&r&r encontradas en la mayoría de los bosques. Además de curar la infección, las vacunas también te dan más de &b&l5 minutos de inmunidad&r&r contra la infección."				""
+				"Alternativamente, &l&emanzanas doradas&r&r también pueden curar una infección, aunque no proporcionan cualquier inmunidad adicional."				""
+				"El entorno yace en ruinas, invadido por los muertos vivientes, y la supervivencia ahora recae sobre &4&lsus&r&rhombros."			]
+			disable_toast: true
+			icon: "cure:vaccine"
+			id: "2B26182AF32B4C6D"
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "&l&fHay &eEsperanza&r."			tasks: [{
+				id: "544E9ED36F3DAC17"
+				title: "¿Me oyes?"				type: "checkmark"
+			}]
+			title: "&lLa cura&6"			x: 5.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"J e I/EMI es una herramienta muy útil. Está en la derecha de tu inventario. Allí puedes hacer varias cosas:"				""
+				"- Busca un objeto en la &abarra de búsqueda&r en la parte de abajo de tu inventario (&efiltrar por mod con @ al frente&r)"				"¡Haz Clic! en ello y Tú verás su &areceta de crafteo&r"				"¡Haz Clic! en un Objeto en la Receta de crafteo para saber &acómo craftearlo&r"				"- Para muchos objetos, tú puedes &anavegar en la barra de Arriba&r para ver todos los casos de uso del objeto"				""
+				"Consulta la página siguiente para las combinaciones de teclas"				"(todos los atajos predeterminados)"				"{@pagebreak}"				"Atajos de teclado:"				"Pasa el cursor sobre un objeto y pulsa &aR&r (predeterminado) para ver su receta"				"Al pasar el cursor sobre un objeto y pulsa &aU&r (predeterminado) para visualizar sus usos"				"- &adouble-click&r en la barra de búsqueda y tú filtrarás por un objeto con el nombre dado"				"- Tú puedes &arecetas favoritas&r al hacer clic en la &atecla predeterminada \"A\"&r"				"- &a"				"- &aControl + hacer clic izquierdo&r para craftear una receta marcada tanto como sea posible"			]
+			disable_toast: true
+			id: "3DC885EB94E76F65"
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "UseJEI.png"
+			tasks: [{
+				id: "33318B85081B9EA9"
+				title: "J e I"				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			description: ["Este es el libro de guía para el mod \"Seguridad craftear\". Aprende todo sobre defensa de la fortaleza y otro material genial aquí."]			disable_toast: true
+			id: "75FAA3BF860864C8"
+			shape: "circle"
+			size: 1.8d
+			tasks: [{
+				id: "5291908CF9C56D2A"
+				item: "securitycraft:sc_manual"
+				type: "item"
+			}]
+			x: -7.105427357601002E-15d
+			y: 2.999999999999993d
+		}
+		{
+			can_repeat: true
+			description: [
+				"Aprende sobre todos los animales salvajes que encuentras en el entorno aquí."				"&aInteract&r con ello mientras miras a la bestia para abrir su página, ¡pero cuidado!"				""
+				"Nota: No todos los mobs que tú verás en este libro pueden vivir en este entorno."			]
+			disable_toast: true
+			id: "3B47EA987C4268D7"
+			size: 1.8d
+			tasks: [{
+				id: "544080D2CDAF901C"
+				item: "alexsmobs:animal_dictionary"
+				type: "item"
+			}]
+			x: -2.952380952380956d
+			y: 3.047619047619051d
+		}
+		{
+			can_repeat: true
+			description: ["Revisa tu comida &adiversidad Nivel&r aquí. Tú también puedes ver &abuffs&r que puedes obtener al comer comida"]			disable_toast: true
+			id: "0672F6263CB24FFA"
+			size: 1.8d
+			tasks: [{
+				id: "5C2F5E429EC7AADC"
+				item: "solonion:food_book"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			hide_until_deps_visible: true
+			id: "497DCC912E8336BC"
+			invisible: true
+			shape: "none"
+			x: -0.0952380952380949d
+			y: -0.4047619047619051d
+		}
+		{
+			description: [
+				"Estas misiones no son sobre recompensas o progresión; existen para ayudarte a entender el modpack. Cada misión actúa como un tutorial, explicando mecánicas, mods, y sistemas que encontrarás mientras juegas."				""
+				"No hay recompensas de objeto por completar misiones. En su lugar, la verdadera recompensa es el conocimiento: aprender cómo funcionan las cosas, evitar la confusión y sobrevivir más tiempo en este entorno apocalíptico."				""
+				"Tienes la libertad de completar misiones a tu propio ritmo, en cualquier orden, o ignorarlas por completo. Utiliza este libro de misiones como referencia siempre que tengas dudas sobre cómo funciona algo."				""
+				"La supervivencia está hasta ti. Las misiones están aquí para guiar, no para sostener tu mano."			]
+			disable_toast: true
+			icon: "ftbquests:book"
+			id: "6AEEE00BAA6B6718"
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "¡Bienvenido a la Guía de la Misión de la Caminata Maldita!"			tasks: [{
+				id: "79E4FB437D81F3CD"
+				title: "Misión"				type: "checkmark"
+			}]
+			title: "Resumen de la Misión"			x: 7.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Los &9Minimapa&r y &9Mapamundi&r son herramientas esenciales para sobrevivir en este entorno apocalíptico."				"Te ayudan a rastrear tu &adespliegue&r, &amarcar importantes ubicaciones&r, y &anavegar el entorno sin perderse&r."				""
+				"Dedica algo de tiempo a aprender los &eAtajos de teclado y ajustes&r, ya que la mayoría de los atajos de teclado están desvinculados, pero aquí hay algunos de los atajos de teclado más importantes que están vinculados automáticamente -"				"&eExtender Minimapa - Z"				"Config. Minimapa - Y&r"				"&eNvo. - B&r"				"Pto. De Ruta - U&r&r"				"Mapa del Mundo Abierto - M&r"			]
+			disable_toast: true
+			icon: "minecraft:map"
+			id: "320BA770224F51C0"
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "0FD6A7E32CAA5403"
+				title: "Esenciales de Cartografía"				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"El Servidor Público Oficial de Caminata Maldita es el mejor Ubicar para experimentar el modpack junto a otros Jugadores."				""
+				"&nEn el servidor, tú puedes:&r"				""
+				"&4&lReproducir Multijugador Caminata Maldita con la comunidad!&r&r"				""
+				"&l&a¡Únete a un equipo o sobrevive solo en un entorno compartido!&r&r"				""
+				"&b&l¡Obtén ayuda del personal y de los jugadores experimentados!&r&r"				""
+				"&9&l¡Mantente al día con las reglas específicas del servidor y cambios!&r&r&l"				""
+				"&l&e¡Sé parte de la comunidad activa de Caminata Maldita!&r&r&r"				""
+				"El servidor mantiene la misma experiencia fundamental que el modo un jugador, con normas vigentes para asegurar que la jugabilidad sea justa y disfrutable para todos."				""
+				"(La información del servidor, las reglas, y los detalles de conexión se comparten a través del Discord oficial.)"				"&6&l(Tú no puedes acceder al servidor sin unirte al discord)&r&r"			]
+			disable_toast: true
+			icon: "minecraft:zombie_head"
+			id: "706E4B7163DBCE5D"
+			shape: "square"
+			size: 2.0d
+			subtitle: "Servidor Público CW"			tasks: [{
+				id: "713F600C5419612D"
+				title: "Servidor Oficial de Caminata Maldita"				type: "checkmark"
+			}]
+			x: 6.15d
+			y: 3.0d
+		}
+	]
+	title: "Guías y Pistas"}

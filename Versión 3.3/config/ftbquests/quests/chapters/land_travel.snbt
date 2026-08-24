@@ -1,0 +1,203 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "land_travel"
+	group: "497CF89B87773680"
+	id: "133A5BFC122DC3AD"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5009B40F4EC3F8A1"]
+			description: ["&lEn una nueva era, esta placa se utiliza en ambos recetas de armas de fuego, así como para la fabricación de trenes.&r"]			disable_toast: true
+			id: "5CDA803190DB3BD5"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "490891BE4595B4F4"
+				item: {
+					Count: 1
+					id: "create:sturdy_sheet"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "&lLámina Robusta"			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CDA803190DB3BD5"]
+			description: ["&lEs hora de construir trenes.&r"]			disable_toast: true
+			id: "7B1086EF9204A309"
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "0E632A1C012A7F9C"
+				item: {
+					Count: 1
+					id: "create:railway_casing"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "&lRevestimiento de Tren"			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7B1086EF9204A309"]
+			description: ["&lPermite conectar partes de trenes entre sí.&r"]			disable_toast: true
+			id: "3A642A9F8B38C85D"
+			tasks: [{
+				id: "61E6EB78AAB5B33F"
+				item: {
+					Count: 1
+					id: "railways:track_coupler"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B1086EF9204A309"]
+			description: ["&lTe permite almacenar combustible que el tren puede usar&r"]			disable_toast: true
+			id: "328085F6CD97E578"
+			shape: "hexagon"
+			tasks: [{
+				id: "6D261D91DF5C3009"
+				item: {
+					Count: 1
+					id: "railways:fuel_tank"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7B1086EF9204A309"]
+			description: ["&lDetecta si un tren ha pasado por encima de ello.&r"]			disable_toast: true
+			id: "7880E5636618B680"
+			tasks: [{
+				id: "32C019A74B11C3CD"
+				item: {
+					Count: 1
+					id: "create:track_observer"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7B1086EF9204A309"]
+			description: ["&lEsencial que cada tren posea; sin él, no puedes iniciar el viaje.&r"]			disable_toast: true
+			id: "1C5EA671463F6913"
+			shape: "hexagon"
+			tasks: [{
+				id: "672D430FD5DA7C5E"
+				item: {
+					Count: 1
+					id: "create:controls"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4E304527CC6FA414"]
+			description: ["&lEste objeto se utiliza para ensamblar tu primer tren; haz clic derecho en una vía y luego cambia a modo de ensamblaje.&r"]			disable_toast: true
+			id: "1ABD9484A5C9397E"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "151C30431F6B7B82"
+				item: {
+					Count: 1
+					id: "create:track_station"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Ensamblaje de &lTren"			x: -4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7B1086EF9204A309"]
+			description: ["&lTú necesitas estos elementos para crear una ruta que el tren pueda seguir.&r"]			disable_toast: true
+			id: "4E304527CC6FA414"
+			shape: "hexagon"
+			tasks: [{
+				id: "6FC7B02CEEF44651"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "create:tracks"
+					}
+				}
+				title: "Cualquiera #crear:senderos"				type: "item"
+			}]
+			title: "&lSenderos"			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5CDA803190DB3BD5"]
+			description: ["&l&lPermitir que tú hagas \"conductores〖"]			disable_toast: true
+			id: "18C9A6799F758730"
+			tasks: [{
+				id: "209FF6F4A132DCBC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "railways:conductor_caps"
+					}
+				}
+				title: "Cualquiera #ferrocarriles:conductor_caps"				type: "item"
+			}]
+			title: "&lConductores"			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B1086EF9204A309"]
+			description: ["&lTe permite automatizar el flujo de trenes que no son controlados por jugadores.&r"]			disable_toast: true
+			id: "6C095CDD62C1AC38"
+			tasks: [{
+				id: "2785479A93938B87"
+				item: {
+					Count: 1
+					id: "create:track_signal"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			description: ["&lLo mejor de ambos mundos, puede usarse para descender más lento.&r"]			disable_toast: true
+			id: "5791BB8F569D3BDB"
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Cuidado con tu resistencia...oh, juego equivocado..."			tasks: [{
+				id: "23693586B4196066"
+				item: {
+					Count: 1
+					id: "vc_gliders:paraglider_wood"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Parapente"			x: -5.0d
+			y: -2.0d
+		}
+	]
+	title: "Viaje Terrestre"}
